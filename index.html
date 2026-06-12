@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#1E3028">
-<title>Kash Bishop — The Six Mayfair</title>
+<title>The Six Mayfair</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@200;300;400&display=swap" rel="stylesheet">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
@@ -37,7 +37,7 @@
     justify-content: center;
     align-items: flex-start;
     padding: 0;
-    background: 
+    background:
       radial-gradient(ellipse 80% 60% at 50% -10%, rgba(93,138,106,0.18) 0%, transparent 70%),
       var(--green-deep);
   }
@@ -96,13 +96,6 @@
     gap: 6px;
   }
 
-  .logo-svg {
-    width: 100%;
-    max-width: 320px;
-    height: auto;
-    margin-bottom: 8px;
-  }
-
   .logo-image {
     width: 100%;
     max-width: 330px;
@@ -114,56 +107,23 @@
   .logo-text {
     font-family: 'Jost', sans-serif;
     font-weight: 200;
-    font-size: 9px;
-    letter-spacing: 0.45em;
+    font-size: 10px;
+    letter-spacing: 0.55em;
     color: var(--gold);
     text-transform: uppercase;
     margin-top: 2px;
   }
 
-  /* Thin decorative line */
-  .logo-rule {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    width: 120px;
-    margin-top: 6px;
-  }
-  .logo-rule span {
-    flex: 1;
-    height: 0.5px;
-    background: linear-gradient(to right, transparent, var(--gold), transparent);
-  }
-  .logo-rule em {
-    font-style: normal;
+  /* ─── TAGLINE ─── */
+  .tagline {
     font-family: 'Cormorant Garamond', serif;
-    font-size: 9px;
-    color: var(--gold);
-    letter-spacing: 0.3em;
-  }
-
-  /* ─── AVATAR ─── */
-  /* Avatar removed (initials cleaned per design request) */
-
-  /* ─── NAME & TITLE ─── */
-  .name {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 34px;
-    font-weight: 400;
-    color: var(--white);
-    letter-spacing: 0.02em;
-    line-height: 1.1;
-    margin-bottom: 8px;
-  }
-
-  .specialty {
-    font-size: 10.5px;
+    font-size: 16px;
     font-weight: 300;
-    letter-spacing: 0.32em;
-    color: var(--gold);
-    text-transform: uppercase;
+    font-style: italic;
+    color: var(--cream);
+    opacity: 0.75;
+    letter-spacing: 0.08em;
     margin-bottom: 28px;
-    line-height: 1.6;
   }
 
   /* Divider */
@@ -174,6 +134,87 @@
     margin: 0 auto 32px;
     opacity: 0.6;
   }
+
+  /* ─── INSTAGRAM HERO ─── */
+  .instagram-hero {
+    padding: 0 28px 28px;
+  }
+
+  .instagram-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    width: 100%;
+    padding: 22px 24px;
+    background: rgba(255,255,255,0.04);
+    border: 0.5px solid rgba(184,160,106,0.35);
+    text-decoration: none;
+    color: var(--cream);
+    font-family: 'Jost', sans-serif;
+    font-weight: 300;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .instagram-btn::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(93,138,106,0.12);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+  }
+
+  .instagram-btn:hover::before,
+  .instagram-btn:active::before { opacity: 1; }
+
+  .instagram-btn:hover { border-color: rgba(184,160,106,0.65); }
+
+  .instagram-icon {
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(93,138,106,0.2);
+    border: 0.5px solid rgba(184,160,106,0.3);
+  }
+
+  .instagram-icon svg {
+    width: 22px;
+    height: 22px;
+    fill: var(--gold-light);
+  }
+
+  .instagram-text {
+    flex: 1;
+    text-align: left;
+  }
+
+  .instagram-label {
+    font-size: 9px;
+    letter-spacing: 0.4em;
+    text-transform: uppercase;
+    color: rgba(245,240,231,0.6);
+    margin-bottom: 4px;
+  }
+
+  .instagram-handle {
+    font-size: 17px;
+    font-weight: 300;
+    letter-spacing: 0.04em;
+    color: var(--white);
+  }
+
+  .instagram-arrow {
+    font-size: 20px;
+    color: rgba(245,240,231,0.5);
+    transition: transform 0.2s;
+  }
+  .instagram-btn:hover .instagram-arrow { transform: translateX(3px); }
 
   /* ─── CONTACT SECTION ─── */
   .section {
@@ -314,18 +355,6 @@
     border-color: var(--gold);
   }
   .btn:hover svg { transform: scale(1.1); }
-
-  .btn-primary {
-    grid-column: 1 / -1;
-    flex-direction: row;
-    gap: 12px;
-    padding: 18px 20px;
-    background: rgba(184,160,106,0.12);
-    border-color: rgba(184,160,106,0.4);
-    font-size: 10px;
-    letter-spacing: 0.35em;
-  }
-  .btn-primary:hover { background: rgba(184,160,106,0.22); }
 
   /* ─── QR MODAL ─── */
   .qr-overlay {
@@ -476,44 +505,31 @@
 
     <!-- HEADER -->
     <div class="header">
-
-      <!-- Logo -->
       <div class="logo-wrap">
         <img class="logo-image" src="the_six_logo.png" alt="The Six Hair & Beauty">
-        <div class="logo-text" style="margin-top: 10px; font-size: 10px; letter-spacing: 0.55em;">Mayfair</div>
+        <div class="logo-text">Mayfair</div>
       </div>
-
-
-
-      <!-- Name -->
-      <h1 class="name">Kash Bishop</h1>
-      <p class="specialty">Hair Stylist</p>
-
+      <p class="tagline">Hair &amp; Beauty · London</p>
       <div class="divider"></div>
     </div>
 
-    <!-- PERSONAL CONTACTS -->
-    <div class="section">
-      <p class="section-label">Personal</p>
-      <div class="contact-list">
-
-        <a class="contact-item" href="https://wa.me/447548886538?text=Hi%20Kash!%20I%20found%20your%20card%20and%20would%20love%20to%20book%20an%20appointment." target="_blank" rel="noopener">
-          <div class="contact-icon">
-            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
-          </div>
-          <div class="contact-body">
-            <div class="contact-type">WhatsApp</div>
-            <div class="contact-value">+44 7548 886 538</div>
-          </div>
-          <span class="contact-arrow">›</span>
-        </a>
-
-      </div>
+    <!-- INSTAGRAM HERO -->
+    <div class="instagram-hero">
+      <a class="instagram-btn" href="https://www.instagram.com/thesixmayfair?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener">
+        <div class="instagram-icon">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        </div>
+        <div class="instagram-text">
+          <div class="instagram-label">Follow us on Instagram</div>
+          <div class="instagram-handle">@thesixmayfair</div>
+        </div>
+        <span class="instagram-arrow">›</span>
+      </a>
     </div>
 
     <!-- SALON CONTACTS -->
     <div class="section">
-      <p class="section-label">The Six Mayfair</p>
+      <p class="section-label">Contact</p>
       <div class="contact-list">
 
         <a class="contact-item" href="https://wa.me/447880666669?text=Hi%20The%20Six!%20I%20found%20your%20card%20and%20would%20love%20to%20book%20an%20appointment." target="_blank" rel="noopener">
@@ -521,7 +537,7 @@
             <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
           </div>
           <div class="contact-body">
-            <div class="contact-type">WhatsApp Salon</div>
+            <div class="contact-type">WhatsApp</div>
             <div class="contact-value">+44 7880 666 669</div>
           </div>
           <span class="contact-arrow">›</span>
@@ -534,17 +550,6 @@
           <div class="contact-body">
             <div class="contact-type">Phone</div>
             <div class="contact-value">+44 20 4545 6666</div>
-          </div>
-          <span class="contact-arrow">›</span>
-        </a>
-
-        <a class="contact-item" href="https://instagram.com/thesixmayfair" target="_blank" rel="noopener">
-          <div class="contact-icon">
-            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
-          </div>
-          <div class="contact-body">
-            <div class="contact-type">Follow us</div>
-            <div class="contact-value">@thesixmayfair</div>
           </div>
           <span class="contact-arrow">›</span>
         </a>
@@ -577,19 +582,11 @@
     <!-- ACTION BUTTONS -->
     <div class="actions">
 
-      <!-- Save Contact (full row) -->
-      <button class="btn btn-primary" onclick="saveContact()">
-        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17 3H5a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2V7l-4-4zm-5 16a3 3 0 110-6 3 3 0 010 6zm3-10H5V5h10v4z"/></svg>
-        Save Contact
-      </button>
-
-      <!-- QR Code -->
       <button class="btn" onclick="showQR()">
         <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M3 11h8V3H3v8zm2-6h4v4H5V5zm8-2v8h8V3h-8zm6 6h-4V5h4v4zM3 21h8v-8H3v8zm2-6h4v4H5v-4zm13 4h-3v-3h-2v5h5v-2zm0-8h-2v2h2v-2zm2 4h-2v2h2v-2zm0-4h-2v-2h2v2zm2 0h-2v-2h2v2zm0 4h-2v-2h2v2zm-2 4h-2v-2h2v2z"/></svg>
         QR Code
       </button>
 
-      <!-- Share -->
       <button class="btn" onclick="shareCard()">
         <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92 1.61 0 2.92-1.31 2.92-2.92 0-1.61-1.31-2.92-2.92-2.92z"/></svg>
         Share
@@ -620,38 +617,6 @@
 <div class="toast" id="toast"></div>
 
 <script>
-  /* ─── vCard / Save Contact ─── */
-  function saveContact() {
-    const vcard = [
-      'BEGIN:VCARD',
-      'VERSION:3.0',
-      'FN:Kash Bishop',
-      'N:Bishop;Kash;;;',
-      'ORG:The Six Mayfair',
-      'TITLE:Hair Stylist',
-      'TEL;TYPE=CELL,PREF:+447548886538',
-      'TEL;TYPE=WORK:+442045456666',
-      'TEL;TYPE=WORK,MSG:+447880666669',
-      'EMAIL;TYPE=WORK:info@thesix.com',
-      'URL:https://www.thesix.com',
-      'ADR;TYPE=WORK:;;6 Queen Street;London;;W1J 5PA;United Kingdom',
-      'X-SOCIALPROFILE;TYPE=instagram:thesixmayfair',
-      'NOTE:Hair Stylist at The Six Mayfair. For appointments contact via WhatsApp.',
-      'END:VCARD'
-    ].join('\r\n');
-
-    const blob = new Blob([vcard], { type: 'text/vcard;charset=utf-8' });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement('a');
-    a.href = url;
-    a.download = 'Kash-Bishop-TheSix.vcf';
-    document.body.appendChild(a);
-    a.click();
-    document.body.removeChild(a);
-    URL.revokeObjectURL(url);
-    showToast('Contact saved ✓');
-  }
-
   /* ─── QR Code ─── */
   let qrGenerated = false;
 
@@ -687,8 +652,8 @@
   /* ─── Share ─── */
   async function shareCard() {
     const shareData = {
-      title: 'Kash Bishop — The Six Mayfair',
-      text: 'Hair Stylist at The Six Mayfair\nWhatsApp: +44 7548 886538\nSalon: +44 20 4545 6666\nInstagram: @thesixmayfair',
+      title: 'The Six Mayfair',
+      text: 'The Six Mayfair — Hair & Beauty\nWhatsApp: +44 7880 666 669\nPhone: +44 20 4545 6666\nInstagram: @thesixmayfair',
       url: window.location.href
     };
 
